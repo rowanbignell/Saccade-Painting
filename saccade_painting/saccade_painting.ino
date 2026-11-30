@@ -22,6 +22,7 @@
 #define Y PERRY_HEIGHT
 #define IMG perry
 
+//Hardware SPI pins for Arduino Uno
 #define DATA_PIN 11
 #define CLOCK_PIN 13
 
@@ -32,6 +33,7 @@
 CRGB leds[X];
 
 void setup() {
+    // APA102 for DotStars. Uses BGR by default.
     FastLED.addLeds<APA102, DATA_PIN, CLOCK_PIN, BGR>(leds, X);
     //FastLED.setBrightness(100);
     FastLED.clear(true);
