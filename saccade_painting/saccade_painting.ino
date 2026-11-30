@@ -2,6 +2,8 @@
 #include <SPI.h>
 #include <FastLED.h>
 #include <avr/pgmspace.h>
+
+//stimuli, uncomment one header at a time then change X Y and IMG definitions to match the header
 //pokemon
 //#include "charmander.h"
 //#include "eevee.h"
@@ -38,7 +40,7 @@ void setup() {
 void loop(){
     //FastLED.clear(true);
     //FastLED.delay(PRE);
-    for(int i = 0; i < Y; i++){ //column
+    for(int i = 0; i < Y; i++){ //copy a column directly from the IMG array into the leds array
         memcpy_P((void*)leds, (const void*)&IMG[i * X], X * sizeof(CRGB)); 
         FastLED.show();
         //FastLED.delay(DELAY);
