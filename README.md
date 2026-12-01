@@ -1,6 +1,5 @@
 # Saccade-Painting
 Using DotStar light strips to create images that can only be seen while saccading across the LED strip.
-Hardware
 
 ## Core Hardware
 
